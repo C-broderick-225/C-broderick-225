@@ -1,16 +1,20 @@
-## Hi there 👋
+# Conor Broderick
 
-<!--
-**C-broderick-225/C-broderick-225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Custom electric motorcycles, battery systems, and technical illustration in Takoma Park, MD.
 
-Here are some ideas to get you started:
+Founder of Rise Above Concepts LLC. I build high-power e-motos, work on battery and controller systems, and draw watershed and park maps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current work
+- Evader: custom electric motorcycle, QS260R 45H hub motor, Fardriver ND72680, 250A line / 400A peak, 75 mph GPS
+- Stealth Bomber: high-power e-bike development platform
+- Discover Sligo Creek map for Friends of Sligo Creek, Spanish edition in progress
+- Electrical layout tools and PEV build records
+
+## Links
+- Portfolio: https://riseaboveconcepts.com/portfolio.html
+- Rise Above Concepts: https://riseaboveconcepts.com/
+- LinkedIn: https://www.linkedin.com/in/conor-broderick-rac/
+- Instagram: https://www.instagram.com/c.brod.225/
+
+## Contact
+conor@riseaboveconcepts.com
